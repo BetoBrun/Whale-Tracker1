@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06 23:26:01",
+  "timestamp": "2026-12-07 08:30:22",
   "BTC": {
     "status": "error",
     "error": "400 Client Error: Bad Request for url: https://www.deribit.com/api/v2/public/get_instruments?currency=BTC&kind=option&expired=False",
