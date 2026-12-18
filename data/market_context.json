@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T11:24:22Z",
+  "timestamp": "2026-12-18T17:42:29Z",
   "score": 0,
   "market_score": {
     "total_score": 0,
@@ -40,24 +40,24 @@
       "oi_usd": 0.0,
       "long_ratio": 0.5,
       "short_ratio": 0.5,
-      "spot_price": 44531.9
+      "spot_price": 45700.0
     },
     "ETH": {
       "funding_rate": 0.0,
       "oi_usd": 0.0,
       "long_ratio": 0.5,
       "short_ratio": 0.5,
-      "spot_price": 1440.4
+      "spot_price": 1498.46
     }
   },
   "spot_flows": {
     "BTC": {
-      "spot_price": 44531.9,
+      "spot_price": 45700.0,
       "basis_1h": 0.0,
       "spot_chg_1h": 0.0
     },
     "ETH": {
-      "spot_price": 1440.4,
+      "spot_price": 1498.46,
       "basis_1h": 0.0,
       "spot_chg_1h": 0.0
     }
@@ -85,33 +85,33 @@
   "hl_summary": {
     "btc_funding": 0.0013,
     "eth_funding": 0.0013,
-    "btc_oi_usd": 2117486574.0,
-    "eth_oi_usd": 1055315137.0,
+    "btc_oi_usd": 2246691168.0,
+    "eth_oi_usd": 1143580888.0,
     "top5": [
       {
         "coin": "BTC",
         "funding": 0.0013,
-        "oi_usd": 2117486574.0
+        "oi_usd": 2246691168.0
       },
       {
         "coin": "HYPE",
         "funding": 0.0013,
-        "oi_usd": 1201249806.0
+        "oi_usd": 1205532795.0
       },
       {
         "coin": "ETH",
         "funding": 0.0013,
-        "oi_usd": 1055315137.0
+        "oi_usd": 1143580888.0
       },
       {
         "coin": "SOL",
         "funding": 0.0013,
-        "oi_usd": 265945870.0
+        "oi_usd": 279130853.0
       },
       {
         "coin": "ZEC",
-        "funding": 0.0002,
-        "oi_usd": 178091688.0
+        "funding": 0.0013,
+        "oi_usd": 179176116.0
       }
     ]
   }
