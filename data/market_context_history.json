@@ -1,5 +1,10 @@
 [
   {
+    "timestamp": "2027-01-01T08:13:51Z",
+    "score": 0,
+    "bias": "NEUTRO"
+  },
+  {
     "timestamp": "2027-01-01T00:30:30Z",
     "score": 0,
     "bias": "NEUTRO"
@@ -1191,11 +1196,6 @@
   },
   {
     "timestamp": "2026-10-21T22:19:11Z",
-    "score": 0,
-    "bias": "NEUTRO"
-  },
-  {
-    "timestamp": "2026-10-21T18:36:49Z",
     "score": 0,
     "bias": "NEUTRO"
   }
